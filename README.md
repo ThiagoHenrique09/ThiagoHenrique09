@@ -1,13 +1,13 @@
 <img src="./assets/banner.svg" width="100%" alt="Thiago Henrique: low-code, automação e processos">
 
-Trabalho na área de **Qualidade**, onde mapeio processos e desenvolvo soluções **low-code** para automatizar fluxos e aumentar a eficiência operacional. Curso **Análise e Desenvolvimento de Sistemas na FIAP** e estou direcionando minha carreira para a **segurança da informação**.
+Trabalho na área de **Qualidade**, onde desenvolvo sistemas e automações **low-code** para reduzir o trabalho manual e aumentar a eficiência operacional. Curso **Análise e Desenvolvimento de Sistemas na FIAP** e estou direcionando minha carreira para a **segurança da informação**.
 
 [![LinkedIn](https://img.shields.io/badge/Vamos_conversar_no_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/thiago-henrique-043a30350)
 
 ## O que já desenvolvi no mercado de trabalho
 
 **📋 Kanban de implantação**<br>
-Transformei uma planilha desorganizada, com muitos erros e sem banco de dados, em um sistema visual que **mais de 50 pessoas usam todos os dias**. Criei e mantenho o sistema funcionando.
+Criei um sistema visual que substituiu o controle por planilhas e hoje é usado por **mais de 50 pessoas todos os dias**. Também sou eu que mantenho o sistema funcionando.
 
 - **Interface:** front-end e design próprios, com as implantações organizadas em um quadro visual
 - **Dados:** banco PostgreSQL, com validação no preenchimento e conexões a APIs
@@ -42,7 +42,7 @@ Desenvolvi diversas ferramentas low-code, com Google Apps Script, para automatiz
 
 ## Como eu contribuo
 
-- **Processos:** mapeamento, análise e otimização
+- **Desenvolvimento:** sistemas completos, da interface ao banco de dados
 - **Low-code:** criação e manutenção de sistemas com Google Apps Script
 - **Automação:** fluxos de trabalho, bots e notificações
 - **Integração:** APIs e bancos de dados
